@@ -1,0 +1,17 @@
+[package]
+name = "redis-streams-macros"
+version = "0.1.0"
+edition = "2024"
+authors = ["fpena2 <fpena2@unh.newhaven.edu>"]
+description = "Derive macro for redis-streams-om: generates a manager struct from #[derive(StreamModel)]."
+license = "Apache-2.0"
+repository = "https://github.com/fpena2/redis-streams-om"
+keywords = ["redis", "streams", "proc-macro"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
